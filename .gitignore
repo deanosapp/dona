@@ -17,9 +17,6 @@
 /.next/
 /out/
 
-# netlify build output
-/.netlify/
-
 # production
 /build
 
