@@ -1,0 +1,19 @@
+{
+  "name": "Dona",
+  "short_name": "Dona",
+  "description": "Dean's personal assistant",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#100f12",
+  "theme_color": "#ef3f45",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

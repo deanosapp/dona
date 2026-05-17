@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="116" fill="#100f12"/>
+  <circle cx="256" cy="250" r="158" fill="#ef3f45" opacity=".22"/>
+  <circle cx="215" cy="210" r="92" fill="#ff9a9d" opacity=".86"/>
+  <circle cx="302" cy="245" r="116" fill="#ef3f45" opacity=".92"/>
+  <circle cx="248" cy="313" r="72" fill="#fff7f4" opacity=".72"/>
+  <text x="256" y="282" font-size="142" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="middle" fill="#ffffff">D</text>
+</svg>
